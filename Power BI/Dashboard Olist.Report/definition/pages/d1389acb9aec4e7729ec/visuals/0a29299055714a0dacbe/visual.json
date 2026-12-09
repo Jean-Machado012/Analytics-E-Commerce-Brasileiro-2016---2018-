@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "0a29299055714a0dacbe",
   "position": {
     "x": 18.916256157635466,
@@ -27,7 +27,8 @@
                 }
               },
               "queryRef": "Medidas.$ | Faturamento",
-              "nativeQueryRef": "$ | Faturamento"
+              "nativeQueryRef": "Faturamento",
+              "displayName": "Faturamento"
             },
             {
               "field": {
@@ -41,7 +42,8 @@
                 }
               },
               "queryRef": "Medidas.# | Qtd Ordens",
-              "nativeQueryRef": "# | Qtd Ordens"
+              "nativeQueryRef": "Qtd Ordens",
+              "displayName": "Qtd Ordens"
             },
             {
               "field": {
@@ -55,7 +57,8 @@
                 }
               },
               "queryRef": "Medidas.# | Qtd Itens",
-              "nativeQueryRef": "# | Qtd Itens"
+              "nativeQueryRef": "Qtd Itens",
+              "displayName": "Qtd Itens"
             }
           ]
         }
@@ -93,6 +96,48 @@
           },
           "selector": {
             "id": "default"
+          }
+        },
+        {
+          "properties": {
+            "labelDisplayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Medidas.$ | Faturamento"
+          }
+        },
+        {
+          "properties": {
+            "labelDisplayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Medidas.# | Qtd Ordens"
+          }
+        },
+        {
+          "properties": {
+            "labelDisplayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Medidas.# | Qtd Itens"
           }
         }
       ],

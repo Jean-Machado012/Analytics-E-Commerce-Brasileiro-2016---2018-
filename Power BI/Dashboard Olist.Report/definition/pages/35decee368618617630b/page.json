@@ -4,5 +4,79 @@
   "displayName": "Customers",
   "displayOption": "FitToPage",
   "height": 1080,
-  "width": 1920
+  "width": 1920,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "image": {
+            "image": {
+              "name": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'Customers.svg'"
+                  }
+                }
+              },
+              "url": {
+                "expr": {
+                  "ResourcePackageItem": {
+                    "PackageName": "RegisteredResources",
+                    "PackageType": 1,
+                    "ItemName": "Customers3658624952470527.svg"
+                  }
+                }
+              },
+              "scaling": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'Fit'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "2fb3f78e1e17115b14c5",
+      "target": "495c1c93b8000200c0d6",
+      "type": "DataFilter"
+    },
+    {
+      "source": "2fb3f78e1e17115b14c5",
+      "target": "e510a5d10155b5ca8ec6",
+      "type": "DataFilter"
+    },
+    {
+      "source": "495c1c93b8000200c0d6",
+      "target": "2fb3f78e1e17115b14c5",
+      "type": "DataFilter"
+    },
+    {
+      "source": "495c1c93b8000200c0d6",
+      "target": "e510a5d10155b5ca8ec6",
+      "type": "DataFilter"
+    },
+    {
+      "source": "e510a5d10155b5ca8ec6",
+      "target": "495c1c93b8000200c0d6",
+      "type": "DataFilter"
+    },
+    {
+      "source": "e510a5d10155b5ca8ec6",
+      "target": "2fb3f78e1e17115b14c5",
+      "type": "DataFilter"
+    }
+  ]
 }

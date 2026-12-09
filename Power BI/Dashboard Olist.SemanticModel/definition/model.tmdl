@@ -21,6 +21,9 @@ ref table fato_reviews
 ref table dim_calendario
 ref table dim_hora
 ref table Medidas
+ref table auxPareto
+ref table auxSelecaoVisaoLogistica
+ref table auxSelecaoGeralBarras
 
 ref cultureInfo pt-BR
 

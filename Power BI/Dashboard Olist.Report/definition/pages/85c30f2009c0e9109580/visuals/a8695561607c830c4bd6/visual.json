@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "a8695561607c830c4bd6",
   "position": {
-    "x": 1139.6378811077091,
-    "y": 698.65401057615463,
-    "z": 6,
+    "x": 1139.2698708560779,
+    "y": 699.3902276660898,
+    "z": 6000,
     "height": 351.5356144321662,
-    "width": 741.72174144587939,
-    "tabOrder": 6
+    "width": 749.08374384236458,
+    "tabOrder": 6000
   },
   "visual": {
     "visualType": "tableEx",
@@ -93,6 +93,62 @@
         }
       }
     },
+    "objects": {
+      "grid": [
+        {
+          "properties": {
+            "textSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'''Segoe UI Semibold'', wf_segoe-ui_semibold, helvetica, arial, sans-serif'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
     "drillFilterOtherVisuals": true
   },
   "filterConfig": {
@@ -148,62 +204,6 @@
             }
           ]
         }
-      },
-      {
-        "name": "2f39c416adc8d0d8d503",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Medidas"
-              }
-            },
-            "Property": "# | Qtd Orders Atrasados"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "cac3392fa78004ad3aa8",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Medidas"
-              }
-            },
-            "Property": "% | Pedidos Nao Entregues"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "43f912046d86957a0182",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Medidas"
-              }
-            },
-            "Property": "% | Pedidos Atrasados"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "65453c2335c2a30e34a2",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Medidas"
-              }
-            },
-            "Property": "# | Qtd Pedido Nao Entregues"
-          }
-        },
-        "type": "Advanced"
       }
     ]
   }

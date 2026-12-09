@@ -1,0 +1,27 @@
+table auxPareto
+	lineageTag: 4190f572-1b9f-4a94-8543-3703b6b48560
+
+	measure 'Valor auxPareto' = SELECTEDVALUE('auxPareto'[auxPareto], 8)
+		lineageTag: 79efe285-70f9-45a4-9fd1-2f3c65d20a50
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column auxPareto
+		formatString: 0%;-0%;0%
+		lineageTag: 070d7351-a3fc-4626-92f8-359b63a8df6d
+		summarizeBy: none
+		sourceColumn: [Value]
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 0
+				}
+
+		annotation SummarizationSetBy = User
+
+	partition auxPareto = calculated
+		mode: import
+		source = GENERATESERIES(0.5, 1, 0.1)
+
+	annotation PBI_Id = cef0041de60e4100bd0b5aa1558035c1
+

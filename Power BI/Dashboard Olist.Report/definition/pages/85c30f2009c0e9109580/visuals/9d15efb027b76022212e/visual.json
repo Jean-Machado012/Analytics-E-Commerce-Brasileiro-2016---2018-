@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "9d15efb027b76022212e",
   "position": {
-    "x": 1139.6378811077091,
-    "y": 330.55389075189743,
-    "z": 5,
+    "x": 1139.2698708560779,
+    "y": 342.33311143655976,
+    "z": 5000,
     "height": 340.49261083743846,
     "width": 741.72174144587939,
-    "tabOrder": 5
+    "tabOrder": 5000
   },
   "visual": {
     "visualType": "barChart",
@@ -42,11 +42,28 @@
                       "Entity": "Medidas"
                     }
                   },
-                  "Property": "% | Pedidos Atrasados"
+                  "Property": "% | Pedidos Entregues Prazo"
                 }
               },
-              "queryRef": "Medidas.% | Pedidos Atrasados",
-              "nativeQueryRef": "% | Pedidos Atrasados"
+              "queryRef": "Medidas.% | Pedidos Entregues Prazo",
+              "nativeQueryRef": "Entregues Prazo",
+              "displayName": "Entregues Prazo"
+            }
+          ],
+          "fieldParameters": [
+            {
+              "parameterExpr": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "auxSelecaoVisaoLogistica"
+                    }
+                  },
+                  "Property": "auxSelecaoVisaoLogistica"
+                }
+              },
+              "index": 0,
+              "length": 1
             }
           ]
         }
@@ -61,7 +78,7 @@
                     "Entity": "Medidas"
                   }
                 },
-                "Property": "% | Pedidos Atrasados"
+                "Property": "% | Pedidos Entregues Prazo"
               }
             },
             "direction": "Descending"
@@ -77,7 +94,26 @@
             "maxMarginFactor": {
               "expr": {
                 "Literal": {
-                  "Value": "35L"
+                  "Value": "40L"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            },
+            "labelColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 1,
+                      "Percent": 0
+                    }
+                  }
                 }
               }
             }
@@ -149,6 +185,32 @@
                   "Value": "8D"
                 }
               }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 1,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'''Segoe UI Semibold'', wf_segoe-ui_semibold, helvetica, arial, sans-serif'"
+                }
+              }
             }
           }
         },
@@ -191,10 +253,53 @@
             }
           }
         }
+      ],
+      "dataPoint": [
+        {
+          "properties": {
+            "fill": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#495B8A'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
       ]
     },
     "visualContainerObjects": {
       "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
         {
           "properties": {
             "show": {

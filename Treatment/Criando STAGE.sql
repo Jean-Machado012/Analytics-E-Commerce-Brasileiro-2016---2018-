@@ -9,17 +9,17 @@ BEGIN
 /* ---------- Criando tabelas de STAGE caso elas não existam ---------- */
 
 
-CREATE TABLE IF NOT EXISTS st_customers(
+CREATE TABLE IF NOT EXISTS  staging_analitycs_olist.st_customers(
 	customer_id VARCHAR(100),
     customer_unique_id VARCHAR(100),
     customer_zip_code_prefix INT,
     customer_city VARCHAR(100),
     customer_state VARCHAR(50),
-    INDEX idx_unique (customer_unique_id)
+    INDEX idx_unique (customer_id)
 );
 
 
-CREATE TABLE IF NOT EXISTS st_geolocation(
+CREATE TABLE IF NOT EXISTS staging_analitycs_olist.st_geolocation(
 	zip_code_prefix INT,
     latitude FLOAT,
     longitude FLOAT,
@@ -28,7 +28,7 @@ CREATE TABLE IF NOT EXISTS st_geolocation(
 );
 
 
-CREATE TABLE IF NOT EXISTS st_order_items(
+CREATE TABLE IF NOT EXISTS staging_analitycs_olist.st_order_items(
 	order_id VARCHAR(100),
     order_item_id SMALLINT,
     product_id VARCHAR(100),
@@ -39,7 +39,7 @@ CREATE TABLE IF NOT EXISTS st_order_items(
 );
     
 
-CREATE TABLE IF NOT EXISTS st_order_payments(
+CREATE TABLE IF NOT EXISTS staging_analitycs_olist.st_order_payments(
 	order_id VARCHAR(100),
     payment_sequential SMALLINT,
     payment_type VARCHAR(50),
@@ -48,7 +48,7 @@ CREATE TABLE IF NOT EXISTS st_order_payments(
 );
 
 
-CREATE TABLE IF NOT EXISTS st_order_reviews(
+CREATE TABLE IF NOT EXISTS staging_analitycs_olist.st_order_reviews(
 	review_id VARCHAR(100),
     order_id VARCHAR(100),
     score INT,
@@ -59,7 +59,7 @@ CREATE TABLE IF NOT EXISTS st_order_reviews(
 );
 
 
-CREATE TABLE IF NOT EXISTS st_orders(
+CREATE TABLE IF NOT EXISTS staging_analitycs_olist.st_orders(
 	order_id VARCHAR(100),
     customer_id VARCHAR(100),
     status VARCHAR(30),
@@ -71,19 +71,19 @@ CREATE TABLE IF NOT EXISTS st_orders(
 );
 
 
-CREATE TABLE IF NOT EXISTS st_product_category(
+CREATE TABLE IF NOT EXISTS staging_analitycs_olist.st_product_category(
 	product_category_name VARCHAR(100),
     product_category_name_english VARCHAR(100)
 );
 
 
-CREATE TABLE IF NOT EXISTS st_products(
+CREATE TABLE IF NOT EXISTS staging_analitycs_olist.st_products(
 	product_id VARCHAR(100),
     category_name VARCHAR(50)
 );
 
 
-CREATE TABLE IF NOT EXISTS st_sellers(
+CREATE TABLE IF NOT EXISTS staging_analitycs_olist.st_sellers(
 	seller_id VARCHAR(100),
     seller_zip_code_prefix INT,
     seller_city VARCHAR(50),
@@ -91,7 +91,7 @@ CREATE TABLE IF NOT EXISTS st_sellers(
 );
 
 
-CREATE TABLE IF NOT EXISTS st_api_enderecos(
+CREATE TABLE IF NOT EXISTS staging_analitycs_olist.st_api_enderecos(
 	prefix VARCHAR(5),
     cep VARCHAR(9),
     bairro VARCHAR(100),
@@ -104,20 +104,20 @@ CREATE TABLE IF NOT EXISTS st_api_enderecos(
 
 /* ---------- Limpando área de STAGE ---------- */
 
-TRUNCATE TABLE st_api_enderecos;
-TRUNCATE TABLE st_customers;
-TRUNCATE TABLE st_geolocation;
-TRUNCATE TABLE st_order_items;
-TRUNCATE TABLE st_order_payments;
-TRUNCATE TABLE st_order_reviews;
-TRUNCATE TABLE st_orders;
-TRUNCATE TABLE st_product_category;
-TRUNCATE TABLE st_products;
-TRUNCATE TABLE st_sellers;
+TRUNCATE TABLE staging_analitycs_olist.st_api_enderecos;
+TRUNCATE TABLE staging_analitycs_olist.st_customers;
+TRUNCATE TABLE staging_analitycs_olist.st_geolocation;
+TRUNCATE TABLE staging_analitycs_olist.st_order_items;
+TRUNCATE TABLE staging_analitycs_olist.st_order_payments;
+TRUNCATE TABLE staging_analitycs_olist.st_order_reviews;
+TRUNCATE TABLE staging_analitycs_olist.st_orders;
+TRUNCATE TABLE staging_analitycs_olist.st_product_category;
+TRUNCATE TABLE staging_analitycs_olist.st_products;
+TRUNCATE TABLE staging_analitycs_olist.st_sellers;
 
 /* ---------- Populando área de STAGE ---------- */
 
-INSERT INTO st_customers(
+INSERT INTO staging_analitycs_olist.st_customers(
 	customer_id,
     customer_unique_id,
     customer_zip_code_prefix,
@@ -134,7 +134,7 @@ FROM db_analitycs_olist.customers;
 
 
 
-INSERT INTO st_geolocation(
+INSERT INTO staging_analitycs_olist.st_geolocation(
 	zip_code_prefix,
     latitude,
     longitude,
@@ -150,7 +150,7 @@ FROM db_analitycs_olist.geolocation;
 
 
 
-INSERT INTO st_order_items(
+INSERT INTO staging_analitycs_olist.st_order_items(
 	order_id,
     order_item_id,
     product_id,
@@ -170,7 +170,7 @@ FROM db_analitycs_olist.order_items;
 
 
 
-INSERT INTO st_order_payments(
+INSERT INTO staging_analitycs_olist.st_order_payments(
 	order_id,
     payment_sequential,
     payment_type,
@@ -186,7 +186,7 @@ FROM db_analitycs_olist.order_payments;
 
 
 
-INSERT INTO st_order_reviews(
+INSERT INTO staging_analitycs_olist.st_order_reviews(
 	review_id,
     order_id,
     score,
@@ -206,7 +206,7 @@ FROM db_analitycs_olist.order_reviews;
 
 
 
-INSERT INTO st_orders(
+INSERT INTO staging_analitycs_olist.st_orders(
 	order_id,
     customer_id,
     status,
@@ -228,7 +228,7 @@ FROM db_analitycs_olist.orders;
 
 
 
-INSERT INTO st_product_category(
+INSERT INTO staging_analitycs_olist.st_product_category(
 	product_category_name,
     product_category_name_english
 )
@@ -238,7 +238,7 @@ FROM db_analitycs_olist.product_category;
 
 
 
-INSERT INTO st_products(
+INSERT INTO staging_analitycs_olist.st_products(
 	product_id,
     category_name
 )
@@ -248,7 +248,7 @@ FROM db_analitycs_olist.products;
 
 
 
-INSERT INTO st_sellers(
+INSERT INTO staging_analitycs_olist.st_sellers(
 	seller_id,
     seller_zip_code_prefix,
     seller_city,
@@ -263,7 +263,7 @@ FROM db_analitycs_olist.sellers;
 
 
 
-INSERT INTO st_api_enderecos(
+INSERT INTO staging_analitycs_olist.st_api_enderecos(
 	prefix,
     cep,
     bairro,
@@ -282,7 +282,7 @@ FROM db_analitycs_olist.api_enderecos;
 
 
 /* ---------- Deletando duplicadas da tabela customers ---------- */
-
+/*
 -- Desabilitando Safe Updates
 SET SQL_SAFE_UPDATES = 0;
 
@@ -299,7 +299,7 @@ CREATE TABLE st_dim_customer_limpa(
 INSERT INTO staging_analitycs_olist.st_dim_customer_limpa(
 	customer_unique_id
 )
-SELECT 	DISTINCT(customer_unique_id)
+SELECT 	DISTINCT(customer_id)
 FROM staging_analitycs_olist.st_customers;
 
 -- Inserindo demais campos na tabela temporária
@@ -325,7 +325,7 @@ DROP TABLE staging_analitycs_olist.st_dim_customer_limpa;
 
 -- Habilitando novamente o Safe Updates
 SET SQL_SAFE_UPDATES = 1;
-
+*/
 END $$
 
 DELIMITER ;

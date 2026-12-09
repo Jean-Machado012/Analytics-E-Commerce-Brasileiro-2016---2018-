@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "e510a5d10155b5ca8ec6",
   "position": {
-    "x": 942.70442933697257,
-    "y": 227.48588528491553,
-    "z": 4,
-    "height": 344.173612035681,
-    "width": 364.41911862601523,
-    "tabOrder": 4
+    "x": 975.46531753428314,
+    "y": 163.80455332179471,
+    "z": 4000,
+    "height": 408.59113300492612,
+    "width": 380.98362401810681,
+    "tabOrder": 4000
   },
   "visual": {
     "visualType": "donutChart",
@@ -42,11 +42,28 @@
                       "Entity": "Medidas"
                     }
                   },
-                  "Property": "$ | Faturamento"
+                  "Property": "# | Qtd Itens"
                 }
               },
-              "queryRef": "Medidas.$ | Faturamento",
-              "nativeQueryRef": "$ | Faturamento"
+              "queryRef": "Medidas.# | Qtd Itens",
+              "nativeQueryRef": "Qtd Itens",
+              "displayName": "Qtd Itens"
+            }
+          ],
+          "fieldParameters": [
+            {
+              "parameterExpr": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "auxSelecaoGeralBarras"
+                    }
+                  },
+                  "Property": "auxSelecaoGeralBarras"
+                }
+              },
+              "index": 0,
+              "length": 1
             }
           ]
         }
@@ -61,7 +78,7 @@
                     "Entity": "Medidas"
                   }
                 },
-                "Property": "$ | Faturamento"
+                "Property": "# | Qtd Itens"
               }
             },
             "direction": "Descending"
@@ -85,6 +102,25 @@
               "expr": {
                 "Literal": {
                   "Value": "15D"
+                }
+              }
+            },
+            "labelColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 1,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'''Segoe UI Semibold'', wf_segoe-ui_semibold, helvetica, arial, sans-serif'"
                 }
               }
             }
@@ -124,6 +160,170 @@
               "expr": {
                 "Literal": {
                   "Value": "12D"
+                }
+              }
+            },
+            "labelStyle": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Data'"
+                }
+              }
+            },
+            "labelDisplayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        },
+        {
+          "properties": {
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 1,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "data": [
+              {
+                "dataViewWildcard": {
+                  "matchingOption": 1
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "dataPoint": [
+        {
+          "properties": {
+            "fill": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#495B8A'"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "data": [
+              {
+                "scopeId": {
+                  "Comparison": {
+                    "ComparisonKind": 0,
+                    "Left": {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Entity": "dim_calendario"
+                          }
+                        },
+                        "Property": "Final Semana"
+                      }
+                    },
+                    "Right": {
+                      "Literal": {
+                        "Value": "'Seg a Sex'"
+                      }
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "properties": {
+            "fill": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#616161'"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "data": [
+              {
+                "scopeId": {
+                  "Comparison": {
+                    "ComparisonKind": 0,
+                    "Left": {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Entity": "dim_calendario"
+                          }
+                        },
+                        "Property": "Final Semana"
+                      }
+                    },
+                    "Right": {
+                      "Literal": {
+                        "Value": "'Final de Semana'"
+                      }
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }

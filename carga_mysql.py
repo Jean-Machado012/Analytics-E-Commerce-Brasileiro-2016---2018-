@@ -694,6 +694,6 @@ def insert_dados():
 
 if __name__ == '__main__':
     read_tables()
-    # create_tables()
-    # insert_dados()
-    # insert_dados_api_enderecos(df_enderecos_api)
+    create_tables()
+    insert_dados()
+    insert_dados_api_enderecos(df_enderecos_api)

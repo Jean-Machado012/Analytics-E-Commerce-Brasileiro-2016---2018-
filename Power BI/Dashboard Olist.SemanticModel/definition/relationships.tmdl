@@ -10,14 +10,6 @@ relationship 082bf6d3-8dcf-4351-2984-7833a6047b90
 	fromColumn: fato_reviews.answer_time
 	toColumn: dim_hora.Tempo
 
-relationship 5401444d-5f55-2e66-3f8f-83b76b3c0f68
-	fromColumn: fato_orders.idSeller
-	toColumn: dim_sellers.id
-
-relationship 4ca62be2-32ba-24ff-13fc-a1a756f6e3bd
-	fromColumn: fato_orders.idProduto
-	toColumn: dim_products.id
-
 relationship 52239575-8405-7159-91f3-b77ed6829e4d
 	fromColumn: fato_orders.hora_compra
 	toColumn: dim_hora.Tempo
@@ -26,4 +18,25 @@ relationship 2a83c3c6-a1a2-d467-15a9-56de1490da25
 	toCardinality: many
 	fromColumn: fato_orders.idCustomer
 	toColumn: dim_customers.idCustomer
+
+relationship d796fc67-33d7-b984-379e-a2b35e979cac
+	fromColumn: fato_orders.idProduto
+	toColumn: dim_products.idProduto
+
+relationship 7a6373b3-aaba-2cfe-ef29-cb2e2a1a3347
+	fromColumn: fato_orders.idSeller
+	toColumn: dim_sellers.idSeller
+
+relationship AutoDetected_0dd7a547-6739-4fc0-bd62-028c0213c980
+	fromColumn: fato_reviews.idSeller
+	toColumn: dim_sellers.idSeller
+
+relationship e46d77c5-84b1-53f5-a39a-97ce7817d70d
+	toCardinality: many
+	fromColumn: fato_reviews.idCustomer
+	toColumn: dim_customers.idCustomer
+
+relationship AutoDetected_6e024fd4-4ec1-4623-b98e-9df7f57b4d6c
+	fromColumn: fato_reviews.idProduto
+	toColumn: dim_products.idProduto
 

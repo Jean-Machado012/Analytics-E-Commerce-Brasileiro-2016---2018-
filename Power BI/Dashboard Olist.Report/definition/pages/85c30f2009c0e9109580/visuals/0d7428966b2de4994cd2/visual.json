@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "0d7428966b2de4994cd2",
   "position": {
-    "x": 245.15458993476238,
-    "y": 131.77982604679798,
+    "x": 158.28305152443085,
+    "y": 158.28305152443085,
     "z": 0,
     "height": 171.16655571827988,
-    "width": 1636.205032618826,
+    "width": 1730.0705631740116,
     "tabOrder": 0
   },
   "visual": {
@@ -83,7 +83,8 @@
                 }
               },
               "queryRef": "Medidas.Tempo Medio Pagamento / Recebido Customer",
-              "nativeQueryRef": "Tempo Medio Pagamento / Recebido Customer"
+              "nativeQueryRef": "Tempo Medio Pagamento / Recebido",
+              "displayName": "Tempo Medio Pagamento / Recebido"
             }
           ]
         }
@@ -121,6 +122,79 @@
           },
           "selector": {
             "metadata": "Medidas.Tempo Compra / Entrega"
+          }
+        }
+      ],
+      "divider": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
+          }
+        }
+      ],
+      "fillCustom": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "outline": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
+          }
+        }
+      ],
+      "label": [
+        {
+          "properties": {
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 1,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "13D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
           }
         }
       ]

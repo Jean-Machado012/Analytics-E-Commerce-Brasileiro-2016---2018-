@@ -75,6 +75,39 @@ table fato_reviews
 
 		annotation UnderlyingDateTimeDataType = Time
 
+	column idCustomer
+		dataType: string
+		lineageTag: da2be40a-a5f8-4744-98f7-72cac6eb0ab6
+		summarizeBy: none
+		sourceColumn: idCustomer
+
+		annotation SummarizationSetBy = Automatic
+
+	column idSeller
+		dataType: string
+		lineageTag: c6d02453-9da0-445b-8fe8-b8fd7f200919
+		summarizeBy: none
+		sourceColumn: idSeller
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Score Estrela' = CONCATENATE(fato_reviews[score], "⭐")
+		lineageTag: 958cfece-2c9b-41c5-a3f4-0df28f499c4c
+		summarizeBy: none
+		sortByColumn: score
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column idProduto
+		dataType: string
+		lineageTag: d0453d7c-a93e-4a06-b43a-9b3d49893107
+		summarizeBy: none
+		sourceColumn: idProduto
+
+		annotation SummarizationSetBy = Automatic
+
 	partition fato_reviews = m
 		mode: import
 		source =
@@ -82,10 +115,9 @@ table fato_reviews
 				    Fonte = MySQL.Database("localhost", "dw_analitycs_olist", [ReturnSingleDatabase=true, HierarchicalNavigation=true]),
 				    dw_analitycs_olist = Fonte{[Schema="dw_analitycs_olist"]}[Data],
 				    fato_reviews1 = dw_analitycs_olist{[Name="fato_reviews"]}[Data],
-				    #"Colunas Removidas" = Table.RemoveColumns(fato_reviews1,{"id"}),
-				    #"Tipo Alterado" = Table.TransformColumnTypes(#"Colunas Removidas",{{"idReview", type text}, {"idOrder", type text}, {"score", Int64.Type}, {"comment_title", type text}, {"comment_message", type text}, {"creation_date", type date}, {"answer_date", type date}, {"answer_time", type time}})
+				    #"Colunas Removidas" = Table.RemoveColumns(fato_reviews1,{"id"})
 				in
-				    #"Tipo Alterado"
+				    #"Colunas Removidas"
 
 	annotation PBI_NavigationStepName = Navegação
 

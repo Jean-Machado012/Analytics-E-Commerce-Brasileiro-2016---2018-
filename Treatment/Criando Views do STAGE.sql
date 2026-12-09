@@ -2,18 +2,19 @@
 
 CREATE OR REPLACE VIEW vw_dim_customers
 AS (
-	SELECT 	DISTINCT(A.customer_unique_id)		AS 'idCustomer',
+	SELECT 	DISTINCT(A.customer_id)				AS 'idCustomer',
+			C.order_id							AS 'idOrder',
 			A.customer_zip_code_prefix			AS 'prefix',
-			C.cep,
-			C.bairro,
-			C.estado,
+			B.cep,
+			B.bairro,
+			B.estado,
 			A.customer_state					AS 'UF',
-			C.regiao
+			B.regiao
 	FROM staging_analitycs_olist.st_customers 			A
-	LEFT JOIN staging_analitycs_olist.st_geolocation	B
-		ON A.customer_zip_code_prefix = B.zip_code_prefix
-	LEFT JOIN staging_analitycs_olist.st_api_enderecos	C
-		ON A.customer_zip_code_prefix = C.prefix
+	LEFT JOIN staging_analitycs_olist.st_api_enderecos	B
+		ON A.customer_zip_code_prefix = B.prefix
+	LEFT JOIN staging_analitycs_olist.st_orders			C
+		ON A.customer_id = C.customer_id
 );
 
     
@@ -69,25 +70,27 @@ AS (
 			C.payment_sequential				AS 'qtd_methods_payments',
 			C.payment_type,
 			C.payment_installments				AS 'qtd_parcelada'
-	FROM st_orders									A
-	LEFT JOIN st_order_items						B
+	FROM staging_analitycs_olist.st_orders									A
+	LEFT JOIN staging_analitycs_olist.st_order_items						B
 		ON A.order_id = B.order_id				
-	LEFT JOIN st_order_payments						C
+	LEFT JOIN staging_analitycs_olist.st_order_payments						C
 		ON A.order_id = C.order_id
 );
     
 
 
-CREATE OR REPLACE VIEW vw_fato_reviews
+CREATE OR REPLACE VIEW staging_analitycs_olist.vw_fato_reviews
 AS (
-	SELECT	review_id	AS 'idReview',
-			order_id	AS 'idOrder',
-			score,
-			comment_title,
-			comment_message,
-			DATE(creation_date)		AS 'creation_date',
-			DATE(answer_timestamp)	AS 'answer_date',
-			TIME(answer_timestamp)	AS 'answer_time'
-	FROM st_order_reviews
+	SELECT	A.review_id	AS 'idReview',
+			A.order_id	AS 'idOrder',
+            B.idCustomer,
+			A.score,
+			A.comment_title,
+			A.comment_message,
+			DATE(A.creation_date)		AS 'creation_date',
+			DATE(A.answer_timestamp)	AS 'answer_date',
+			TIME(A.answer_timestamp)	AS 'answer_time'
+	FROM staging_analitycs_olist.st_order_reviews		A
+    LEFT JOIN staging_analitycs_olist.vw_fato_orders	B
+		ON A.order_id = B.idOrder
 );
-

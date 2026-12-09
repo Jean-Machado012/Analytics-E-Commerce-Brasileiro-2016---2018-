@@ -4,5 +4,79 @@
   "displayName": "Geral",
   "displayOption": "FitToPage",
   "height": 1080,
-  "width": 1920
+  "width": 1920,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "image": {
+            "image": {
+              "name": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'Geral.svg'"
+                  }
+                }
+              },
+              "url": {
+                "expr": {
+                  "ResourcePackageItem": {
+                    "PackageName": "RegisteredResources",
+                    "PackageType": 1,
+                    "ItemName": "Geral49519203122464583.svg"
+                  }
+                }
+              },
+              "scaling": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'Fit'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "d376718861e4eb3ffd0f",
+      "target": "f738419a1ac5fdd8ddb6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "f738419a1ac5fdd8ddb6",
+      "target": "53b020816809e2c937da",
+      "type": "NoFilter"
+    },
+    {
+      "source": "f738419a1ac5fdd8ddb6",
+      "target": "d376718861e4eb3ffd0f",
+      "type": "NoFilter"
+    },
+    {
+      "source": "d376718861e4eb3ffd0f",
+      "target": "5660cc820e092d100951",
+      "type": "NoFilter"
+    },
+    {
+      "source": "1b27785d1ac40247c71a",
+      "target": "53b020816809e2c937da",
+      "type": "DataFilter"
+    },
+    {
+      "source": "1b27785d1ac40247c71a",
+      "target": "5660cc820e092d100951",
+      "type": "DataFilter"
+    }
+  ]
 }

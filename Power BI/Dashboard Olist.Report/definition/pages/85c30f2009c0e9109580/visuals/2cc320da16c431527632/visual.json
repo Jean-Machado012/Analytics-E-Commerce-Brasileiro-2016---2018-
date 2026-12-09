@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "2cc320da16c431527632",
   "position": {
-    "x": 245.15458993476238,
-    "y": 698.65401057615463,
-    "z": 1,
-    "height": 351.5356144321662,
-    "width": 495.09466116362671,
-    "tabOrder": 1
+    "x": 158.28305152443085,
+    "y": 682.82572227399817,
+    "z": 1000,
+    "height": 368.10011982425777,
+    "width": 511.65916655571834,
+    "tabOrder": 1000
   },
   "visual": {
     "visualType": "barChart",
@@ -46,7 +46,24 @@
                 }
               },
               "queryRef": "Medidas.% | Pedidos Entregues Prazo",
-              "nativeQueryRef": "% | Pedidos Entregues Prazo"
+              "nativeQueryRef": "Entregues Prazo",
+              "displayName": "Entregues Prazo"
+            }
+          ],
+          "fieldParameters": [
+            {
+              "parameterExpr": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "auxSelecaoVisaoLogistica"
+                    }
+                  },
+                  "Property": "auxSelecaoVisaoLogistica"
+                }
+              },
+              "index": 0,
+              "length": 1
             }
           ]
         }
@@ -80,6 +97,32 @@
                   "Value": "true"
                 }
               }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 1,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'''Segoe UI Semibold'', wf_segoe-ui_semibold, helvetica, arial, sans-serif'"
+                }
+              }
             }
           }
         }
@@ -91,6 +134,25 @@
               "expr": {
                 "Literal": {
                   "Value": "true"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            },
+            "labelColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 1,
+                      "Percent": 0
+                    }
+                  }
                 }
               }
             }
@@ -109,10 +171,53 @@
             }
           }
         }
+      ],
+      "dataPoint": [
+        {
+          "properties": {
+            "fill": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#495B8A'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
       ]
     },
     "visualContainerObjects": {
       "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
         {
           "properties": {
             "show": {
@@ -230,20 +335,6 @@
             }
           ]
         }
-      },
-      {
-        "name": "838f14f9e91b0e0ba267",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Medidas"
-              }
-            },
-            "Property": "% | Pedidos Entregues Prazo"
-          }
-        },
-        "type": "Advanced"
       }
     ]
   }

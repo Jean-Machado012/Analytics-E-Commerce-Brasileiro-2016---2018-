@@ -1,0 +1,49 @@
+table auxSelecaoGeralBarras
+	lineageTag: 8bea3b9d-4653-4bdd-9e92-1c37a3e2926b
+
+	column auxSelecaoGeralBarras
+		lineageTag: 55ac4b82-3356-424e-931c-3dc4b2426f7a
+		summarizeBy: none
+		sourceColumn: [Value1]
+		sortByColumn: 'auxSelecaoGeralBarras Pedido'
+
+		relatedColumnDetails
+			groupByColumn: 'auxSelecaoGeralBarras Campos'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'auxSelecaoGeralBarras Campos'
+		isHidden
+		lineageTag: a1e810bb-71f6-40f8-8749-777359ab808c
+		summarizeBy: none
+		sourceColumn: [Value2]
+		sortByColumn: 'auxSelecaoGeralBarras Pedido'
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 3,
+				  "kind": 2
+				}
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'auxSelecaoGeralBarras Pedido'
+		isHidden
+		formatString: 0
+		lineageTag: 92482fc5-fda4-4ac0-a2f4-c270fb2dfe1b
+		summarizeBy: sum
+		sourceColumn: [Value3]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition auxSelecaoGeralBarras = calculated
+		mode: import
+		source =
+				{
+				    ("Faturamento", NAMEOF('Medidas'[$ | Faturamento]), 0),
+				    ("Qtd Itens", NAMEOF('Medidas'[# | Qtd Itens]), 1),
+				    ("Ticket Medio", NAMEOF('Medidas'[$ | Ticket Medio]), 2)
+				}
+
+	annotation PBI_Id = f226cd9e19944abc87864bcf2ededa53
+

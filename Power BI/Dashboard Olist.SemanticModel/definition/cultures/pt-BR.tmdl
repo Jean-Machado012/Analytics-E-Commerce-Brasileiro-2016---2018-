@@ -133,53 +133,6 @@ cultureInfo pt-BR
 			        }
 			      ]
 			    },
-			    "dim_customer.id": {
-			      "Definition": {
-			        "Binding": {
-			          "ConceptualEntity": "dim_customers",
-			          "ConceptualProperty": "id"
-			        }
-			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "id": {
-			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "identification": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.736
-			          }
-			        },
-			        {
-			          "identity": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.736
-			          }
-			        },
-			        {
-			          "credential": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.714
-			          }
-			        }
-			      ],
-			      "NameType": "Identifier"
-			    },
 			    "dim_customer.id_customer": {
 			      "Definition": {
 			        "Binding": {
@@ -541,53 +494,6 @@ cultureInfo pt-BR
 			        }
 			      ]
 			    },
-			    "dim_product.id": {
-			      "Definition": {
-			        "Binding": {
-			          "ConceptualEntity": "dim_products",
-			          "ConceptualProperty": "id"
-			        }
-			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "id": {
-			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "identification": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.736
-			          }
-			        },
-			        {
-			          "identity": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.736
-			          }
-			        },
-			        {
-			          "credential": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.714
-			          }
-			        }
-			      ],
-			      "NameType": "Identifier"
-			    },
 			    "dim_product.id_produto": {
 			      "Definition": {
 			        "Binding": {
@@ -794,53 +700,6 @@ cultureInfo pt-BR
 			          }
 			        }
 			      ]
-			    },
-			    "dim_sellers.id": {
-			      "Definition": {
-			        "Binding": {
-			          "ConceptualEntity": "dim_sellers",
-			          "ConceptualProperty": "id"
-			        }
-			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "id": {
-			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "identification": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.736
-			          }
-			        },
-			        {
-			          "identity": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.736
-			          }
-			        },
-			        {
-			          "credential": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.714
-			          }
-			        }
-			      ],
-			      "NameType": "Identifier"
 			    },
 			    "dim_sellers.id_seller": {
 			      "Definition": {
@@ -4019,6 +3878,16 @@ cultureInfo pt-BR
 			            "State": "Generated",
 			            "Weight": 0.99
 			          }
+			        },
+			        {
+			          "Mês": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -5010,6 +4879,16 @@ cultureInfo pt-BR
 			            },
 			            "Weight": 0.599
 			          }
+			        },
+			        {
+			          "Qtd Itens": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -5035,6 +4914,16 @@ cultureInfo pt-BR
 			              "Agent": "Thesaurus"
 			            },
 			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "Faturamento": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
 			          }
 			        }
 			      ]
@@ -5082,6 +4971,16 @@ cultureInfo pt-BR
 			            },
 			            "Weight": 0.599
 			          }
+			        },
+			        {
+			          "Qtd Ordens": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -5108,6 +5007,26 @@ cultureInfo pt-BR
 			            },
 			            "Weight": 0.617
 			          }
+			        },
+			        {
+			          "Ticket Medio": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Ticket Médio": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -5133,6 +5052,16 @@ cultureInfo pt-BR
 			              "Agent": "Thesaurus"
 			            },
 			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "Preço Médio": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
 			          }
 			        }
 			      ]
@@ -5182,7 +5111,7 @@ cultureInfo pt-BR
 			          }
 			        },
 			        {
-			          "# | Itens por Atendimento": {
+			          "Itens por Atendimento": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
@@ -5969,6 +5898,16 @@ cultureInfo pt-BR
 			            },
 			            "Weight": 0.599
 			          }
+			        },
+			        {
+			          "Taxa Recorrência": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -5994,6 +5933,16 @@ cultureInfo pt-BR
 			              "Agent": "Thesaurus"
 			            },
 			            "Weight": 0.624
+			          }
+			        },
+			        {
+			          "Valor Médio Itens": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
 			          }
 			        }
 			      ]
@@ -6091,6 +6040,16 @@ cultureInfo pt-BR
 			            },
 			            "Weight": 0.624
 			          }
+			        },
+			        {
+			          "Frete Medio Item": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -6116,6 +6075,16 @@ cultureInfo pt-BR
 			              "Agent": "Thesaurus"
 			            },
 			            "Weight": 0.624
+			          }
+			        },
+			        {
+			          "Frete Medio Pedido": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
 			          }
 			        }
 			      ]
@@ -6249,22 +6218,6 @@ cultureInfo pt-BR
 			        }
 			      ]
 			    },
-			    "dim_customer.cidade": {
-			      "Definition": {
-			        "Binding": {
-			          "ConceptualEntity": "dim_customers",
-			          "ConceptualProperty": "cidade"
-			        }
-			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "cidade": {
-			            "State": "Generated"
-			          }
-			        }
-			      ]
-			    },
 			    "medida.qtd_clientes_ano": {
 			      "Definition": {
 			        "Binding": {
@@ -6308,6 +6261,16 @@ cultureInfo pt-BR
 			            },
 			            "Weight": 0.605
 			          }
+			        },
+			        {
+			          "Qtd Clientes por Ano": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -6343,6 +6306,16 @@ cultureInfo pt-BR
 			              "Agent": "Thesaurus"
 			            },
 			            "Weight": 0.605
+			          }
+			        },
+			        {
+			          "%  Variação Faturamento Mensal": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
 			          }
 			        }
 			      ]
@@ -6474,6 +6447,16 @@ cultureInfo pt-BR
 			            },
 			            "Weight": 0.605
 			          }
+			        },
+			        {
+			          "Qtd Clientes Novos": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -6525,6 +6508,16 @@ cultureInfo pt-BR
 			              "Agent": "Thesaurus"
 			            },
 			            "Weight": 0.624
+			          }
+			        },
+			        {
+			          "Faturamento Clientes Novos": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
 			          }
 			        }
 			      ]
@@ -6762,6 +6755,16 @@ cultureInfo pt-BR
 			            },
 			            "Weight": 0.75
 			          }
+			        },
+			        {
+			          "Tempo Medio Pagamento / Recebido": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -6797,6 +6800,16 @@ cultureInfo pt-BR
 			              "Agent": "Thesaurus"
 			            },
 			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "% Entregues": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
 			          }
 			        }
 			      ]
@@ -6836,7 +6849,27 @@ cultureInfo pt-BR
 			          }
 			        },
 			        {
+			          "% Pedidos Atrasados": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
 			          "% Atrasados": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Atrasados": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
@@ -6882,7 +6915,27 @@ cultureInfo pt-BR
 			          }
 			        },
 			        {
+			          "% Pedidos Não Entregues": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
 			          "% Não Entregues": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Não Entregues": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
@@ -6925,6 +6978,16 @@ cultureInfo pt-BR
 			              "Agent": "Thesaurus"
 			            },
 			            "Weight": 0.605
+			          }
+			        },
+			        {
+			          "Entregues Prazo": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
 			          }
 			        },
 			        {
@@ -7026,6 +7089,16 @@ cultureInfo pt-BR
 			            },
 			            "Weight": 0.9
 			          }
+			        },
+			        {
+			          "Atrasados": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -7052,11 +7125,1553 @@ cultureInfo pt-BR
 			            },
 			            "Weight": 0.9
 			          }
+			        },
+			        {
+			          "Não Entregues": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dim_customer.cidade": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_customers",
+			          "ConceptualProperty": "cidade"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cidade": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fato_review.id_customer": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_reviews",
+			          "ConceptualProperty": "idCustomer"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "id customer": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "idCustomer": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "customer": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "id client": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "id consumer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "id user": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "id buyer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "id patron": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "id purchaser": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "id shopper": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "client": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "consumer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "user": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        }
+			      ]
+			    },
+			    "fato_review.id_seller": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_reviews",
+			          "ConceptualProperty": "idSeller"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "id seller": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "idSeller": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "seller": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "identification seller": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity seller": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier seller": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential seller": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "id vender": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "id vendor": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "id retailer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "id wholesaler": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "id supplier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "id trader": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        }
+			      ]
+			    },
+			    "fato_review.score_estrela": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_reviews",
+			          "ConceptualProperty": "Score Estrela"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "score estrela": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "estrela": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "fato_review.id_produto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fato_reviews",
+			          "ConceptualProperty": "idProduto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "id produto": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "idProduto": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification produto": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity produto": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier produto": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential produto": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "medida.qtd_avaliacoes": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "# | Qtd Avaliacoes"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "# | qtd avaliacoes": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "no | qtd avaliacoe": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "num | qtd avaliacoe": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "number | qtd avaliacoe": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "Qtd Avaliações": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "medida.nota_media_avaliacoes": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Nota Media Avaliacoes"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nota media avaliacoes": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Nota Média Avaliações": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "medida.avaliacoes_positivas": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "% Avaliacoes Positivas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "% avaliacoes positivas": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "percentage avaliacoe positiva": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "pct avaliacoe positiva": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "medida.avaliacoes_negativas": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "% Avaliacoes Negativas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "% avaliacoes negativas": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "percentage avaliacoe negativa": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "pct avaliacoe negativa": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "medida.avaliacoes_neutras": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "% Avaliacoes Neutras"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "% avaliacoes neutras": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "percentage avaliacoe neutra": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "pct avaliacoe neutra": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "medida.faturamento_acumulado": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "$ | Faturamento Acumulado"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "$ | faturamento acumulado": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dollar | faturamento acumulado": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "Faturamento Acumulado": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "medida.pareto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "% | Pareto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "% | pareto": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "percentage | pareto": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "pct | pareto": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "Pareto": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "medida.faturamento_selecao_pareto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "$ | Faturamento Selecao Pareto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "$ | faturamento selecao pareto": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dollar | faturamento selecao pareto": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.624
+			          }
+			        }
+			      ]
+			    },
+			    "medida.qtd_produtos_pareto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "# | Qtd Produtos Pareto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "# | qtd produtos pareto": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "no | qtd produto pareto": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.605
+			          }
+			        },
+			        {
+			          "num | qtd produto pareto": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.605
+			          }
+			        },
+			        {
+			          "number | qtd produto pareto": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.605
+			          }
+			        }
+			      ]
+			    },
+			    "medida.qtd_produtos_pareto1": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "% | Qtd Produtos Pareto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "% | qtd produtos pareto": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "percentage | qtd produto pareto": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.624
+			          }
+			        },
+			        {
+			          "pct | qtd produto pareto": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.605
+			          }
+			        }
+			      ]
+			    },
+			    "medida.aux_qtd_produtos_pareto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "% | Aux Qtd Produtos Pareto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "% | aux qtd produtos pareto": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.aux_selecao_pareto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "% | Aux Selecao Pareto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "% | aux selecao pareto": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "percentage | aux selecao pareto": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.624
+			          }
+			        },
+			        {
+			          "pct | aux selecao pareto": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.605
+			          }
+			        }
+			      ]
+			    },
+			    "medida.qtd_pedidos_entregues": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "# | Qtd Pedidos Entregues"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "# | qtd pedidos entregues": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "no | qtd pedido entregue": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.605
+			          }
+			        },
+			        {
+			          "num | qtd pedido entregue": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.605
+			          }
+			        },
+			        {
+			          "number | qtd pedido entregue": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.605
+			          }
+			        },
+			        {
+			          "Entregues": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "aux_pareto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "auxPareto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "aux pareto": {
+			            "State": "Generated",
+			            "Weight": 0.87
+			          }
+			        },
+			        {
+			          "auxPareto": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.8613
+			          }
+			        }
+			      ]
+			    },
+			    "aux_pareto.aux_pareto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "auxPareto",
+			          "ConceptualProperty": "auxPareto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "aux pareto": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "auxPareto": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "aux_pareto.valor_auxPareto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "auxPareto",
+			          "ConceptualProperty": "Valor auxPareto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "valor auxPareto": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.t__top_5_estados_pedidos_atrasados": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "T | Top 5 Estados Pedidos Atrasados"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "t | top 5 estados pedidos atrasados": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.faturamento_formatado": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "$ | Faturamento Formatado"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "$ | faturamento formatado": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dollar | faturamento formatado": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        }
+			      ]
+			    },
+			    "medida.maior_avaliacoes_estado": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "# | Maior Avaliacoes Estado"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "# | maior avaliacoes estado": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "no | maior avaliacoe estado": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.605
+			          }
+			        },
+			        {
+			          "num | maior avaliacoe estado": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.605
+			          }
+			        },
+			        {
+			          "number | maior avaliacoe estado": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.605
+			          }
+			        }
+			      ]
+			    },
+			    "medida.menor_avaliacoes_estado": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "# | Menor Avaliacoes Estado"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "# | menor avaliacoes estado": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "no | menor avaliacoe estado": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.605
+			          }
+			        },
+			        {
+			          "num | menor avaliacoe estado": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.605
+			          }
+			        },
+			        {
+			          "number | menor avaliacoe estado": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.605
+			          }
+			        }
+			      ]
+			    },
+			    "aux_selecao_visao_logistica": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "auxSelecaoVisaoLogistica"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "aux selecao visao logistica": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "auxSelecaoVisaoLogistica": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "aux_selecao_visao_logistica.aux_selecao_visao_logistica": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "auxSelecaoVisaoLogistica",
+			          "ConceptualProperty": "auxSelecaoVisaoLogistica"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "aux selecao visao logistica": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "aux selecao visao logistica name": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "auxSelecaoVisaoLogistica": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ],
+			      "NameType": "Name"
+			    },
+			    "aux_selecao_visao_logistica.auxSelecaoVisaoLogistica_campos": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "auxSelecaoVisaoLogistica",
+			          "ConceptualProperty": "auxSelecaoVisaoLogistica Campos"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "auxSelecaoVisaoLogistica campos": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "aux_selecao_visao_logistica.auxSelecaoVisaoLogistica_pedido": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "auxSelecaoVisaoLogistica",
+			          "ConceptualProperty": "auxSelecaoVisaoLogistica Pedido"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "auxSelecaoVisaoLogistica pedido": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "aux_selecao_geral_barra": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "auxSelecaoGeralBarras"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "aux selecao geral barra": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "auxSelecaoGeralBarras": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "aux_selecao_geral_barra.aux_selecao_geral_barra": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "auxSelecaoGeralBarras",
+			          "ConceptualProperty": "auxSelecaoGeralBarras"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "aux selecao geral barra": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "aux selecao geral barra name": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "auxSelecaoGeralBarras": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ],
+			      "NameType": "Name"
+			    },
+			    "aux_selecao_geral_barra.auxSelecaoGeralBarras_campos": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "auxSelecaoGeralBarras",
+			          "ConceptualProperty": "auxSelecaoGeralBarras Campos"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "auxSelecaoGeralBarras campos": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "auxSelecaoGeralBarra campos": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        }
+			      ]
+			    },
+			    "aux_selecao_geral_barra.auxSelecaoGeralBarras_pedido": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "auxSelecaoGeralBarras",
+			          "ConceptualProperty": "auxSelecaoGeralBarras Pedido"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "auxSelecaoGeralBarras pedido": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "auxSelecaoGeralBarra pedido": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        }
+			      ]
+			    },
+			    "medida.cor__faturamento": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Cor | Faturamento"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cor | faturamento": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.cor__faturamento_detalhe": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Cor | Faturamento Detalhe"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cor | faturamento detalhe": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.variacao_faturamento_mensal_detalhe": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "% | Variacao Faturamento Mensal Detalhe"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "% | variacao faturamento mensal detalhe": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.seller_mais_votado": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Seller mais votado"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "seller mais votado": {
+			            "State": "Generated"
+			          }
 			        }
 			      ]
 			    }
 			  },
 			  "Relationships": {
+			    "fato_review_has_dim_calendario": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_reviews"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_review": {
+			          "Target": {
+			            "Entity": "fato_review"
+			          }
+			        },
+			        "dim_calendario": {
+			          "Target": {
+			            "Entity": "dim_calendario"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_review"
+			            },
+			            "Object": {
+			              "Role": "dim_calendario"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_reviews_have_dim_calendarios"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_calendario"
+			            },
+			            "Object": {
+			              "Role": "fato_review"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_calendarios_have_fato_reviews"
+			        }
+			      ]
+			    },
+			    "fato_order_has_dim_sellers": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_order": {
+			          "Target": {
+			            "Entity": "fato_order"
+			          }
+			        },
+			        "dim_sellers": {
+			          "Target": {
+			            "Entity": "dim_sellers"
+			          },
+			          "Nouns": [
+			            {
+			              "seller": {
+			                "State": "Generated"
+			              }
+			            }
+			          ]
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_order"
+			            },
+			            "Object": {
+			              "Role": "dim_sellers"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_orders_have_dim_sellers"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_sellers"
+			            },
+			            "Object": {
+			              "Role": "fato_order"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_sellers_have_fato_orders"
+			        }
+			      ]
+			    },
+			    "fato_order_has_dim_product": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_order": {
+			          "Target": {
+			            "Entity": "fato_order"
+			          }
+			        },
+			        "dim_product": {
+			          "Target": {
+			            "Entity": "dim_product"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_order"
+			            },
+			            "Object": {
+			              "Role": "dim_product"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_orders_have_dim_products"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_product"
+			            },
+			            "Object": {
+			              "Role": "fato_order"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_products_have_fato_orders"
+			        }
+			      ]
+			    },
+			    "fato_order_has_dim_customer": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_order": {
+			          "Target": {
+			            "Entity": "fato_order"
+			          }
+			        },
+			        "dim_customer": {
+			          "Target": {
+			            "Entity": "dim_customer"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_order"
+			            },
+			            "Object": {
+			              "Role": "dim_customer"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_orders_have_dim_customers"
+			        }
+			      ]
+			    },
+			    "fato_order_has_dim_hora": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_order": {
+			          "Target": {
+			            "Entity": "fato_order"
+			          }
+			        },
+			        "dim_hora": {
+			          "Target": {
+			            "Entity": "dim_hora"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_order"
+			            },
+			            "Object": {
+			              "Role": "dim_hora"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_orders_have_dim_horas"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_hora"
+			            },
+			            "Object": {
+			              "Role": "fato_order"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_horas_have_fato_orders"
+			        }
+			      ]
+			    },
 			    "fato_order_has_dim_calendario": {
 			      "Binding": {
 			        "ConceptualEntity": "fato_orders"
@@ -7100,6 +8715,1088 @@ cultureInfo pt-BR
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "dim_calendarios_have_fato_orders"
+			        }
+			      ]
+			    },
+			    "fato_review_has_medida_seller_mais_votado": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_reviews"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_review": {
+			          "Target": {
+			            "Entity": "fato_review"
+			          }
+			        },
+			        "medida.seller_mais_votado": {
+			          "Target": {
+			            "Entity": "medida.seller_mais_votado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_review"
+			            },
+			            "Object": {
+			              "Role": "medida.seller_mais_votado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_reviews_have_seller_mais_votado"
+			        }
+			      ]
+			    },
+			    "fato_order_has_medida_variacao_faturamento_mensal_detalhe": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_order": {
+			          "Target": {
+			            "Entity": "fato_order"
+			          }
+			        },
+			        "medida.variacao_faturamento_mensal_detalhe": {
+			          "Target": {
+			            "Entity": "medida.variacao_faturamento_mensal_detalhe"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_order"
+			            },
+			            "Object": {
+			              "Role": "medida.variacao_faturamento_mensal_detalhe"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_orders_have___variacao_faturamento_mensal_detalhe"
+			        }
+			      ]
+			    },
+			    "dim_calendario_has_medida_variacao_faturamento_mensal_detalhe": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_calendario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_calendario": {
+			          "Target": {
+			            "Entity": "dim_calendario"
+			          }
+			        },
+			        "medida.variacao_faturamento_mensal_detalhe": {
+			          "Target": {
+			            "Entity": "medida.variacao_faturamento_mensal_detalhe"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_calendario"
+			            },
+			            "Object": {
+			              "Role": "medida.variacao_faturamento_mensal_detalhe"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_calendarios_have___variacao_faturamento_mensal_detalhe"
+			        }
+			      ]
+			    },
+			    "fato_order_has_medida_cor__faturamento_detalhe": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_order": {
+			          "Target": {
+			            "Entity": "fato_order"
+			          }
+			        },
+			        "medida.cor__faturamento_detalhe": {
+			          "Target": {
+			            "Entity": "medida.cor__faturamento_detalhe"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_order"
+			            },
+			            "Object": {
+			              "Role": "medida.cor__faturamento_detalhe"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_orders_have_cor__faturamento_detalhe"
+			        }
+			      ]
+			    },
+			    "dim_calendario_has_medida_cor__faturamento_detalhe": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_calendario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_calendario": {
+			          "Target": {
+			            "Entity": "dim_calendario"
+			          }
+			        },
+			        "medida.cor__faturamento_detalhe": {
+			          "Target": {
+			            "Entity": "medida.cor__faturamento_detalhe"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_calendario"
+			            },
+			            "Object": {
+			              "Role": "medida.cor__faturamento_detalhe"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_calendarios_have_cor__faturamento_detalhe"
+			        }
+			      ]
+			    },
+			    "fato_order_has_medida_cor__faturamento": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_order": {
+			          "Target": {
+			            "Entity": "fato_order"
+			          }
+			        },
+			        "medida.cor__faturamento": {
+			          "Target": {
+			            "Entity": "medida.cor__faturamento"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_order"
+			            },
+			            "Object": {
+			              "Role": "medida.cor__faturamento"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_orders_have_cor__faturamento"
+			        }
+			      ]
+			    },
+			    "dim_calendario_has_medida_cor__faturamento": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_calendario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_calendario": {
+			          "Target": {
+			            "Entity": "dim_calendario"
+			          }
+			        },
+			        "medida.cor__faturamento": {
+			          "Target": {
+			            "Entity": "medida.cor__faturamento"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_calendario"
+			            },
+			            "Object": {
+			              "Role": "medida.cor__faturamento"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_calendarios_have_cor__faturamento"
+			        }
+			      ]
+			    },
+			    "aux_selecao_geral_barra_has_aux_selecao_geral_barra": {
+			      "Binding": {
+			        "ConceptualEntity": "auxSelecaoGeralBarras"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "aux_selecao_geral_barra": {
+			          "Target": {
+			            "Entity": "aux_selecao_geral_barra"
+			          }
+			        },
+			        "aux_selecao_geral_barra.aux_selecao_geral_barra": {
+			          "Target": {
+			            "Entity": "aux_selecao_geral_barra.aux_selecao_geral_barra"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "aux_selecao_geral_barra"
+			            },
+			            "Object": {
+			              "Role": "aux_selecao_geral_barra.aux_selecao_geral_barra"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "aux_selecao_geral_barra_have_aux_selecao_geral_barra"
+			        },
+			        {
+			          "Name": {
+			            "Subject": {
+			              "Role": "aux_selecao_geral_barra"
+			            },
+			            "Name": {
+			              "Role": "aux_selecao_geral_barra.aux_selecao_geral_barra"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "aux_selecao_geral_barra_are_names_IDs_of_aux_selecao_geral_barra"
+			        }
+			      ]
+			    },
+			    "aux_selecao_visao_logistica_has_aux_selecao_visao_logistica": {
+			      "Binding": {
+			        "ConceptualEntity": "auxSelecaoVisaoLogistica"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "aux_selecao_visao_logistica": {
+			          "Target": {
+			            "Entity": "aux_selecao_visao_logistica"
+			          }
+			        },
+			        "aux_selecao_visao_logistica.aux_selecao_visao_logistica": {
+			          "Target": {
+			            "Entity": "aux_selecao_visao_logistica.aux_selecao_visao_logistica"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "aux_selecao_visao_logistica"
+			            },
+			            "Object": {
+			              "Role": "aux_selecao_visao_logistica.aux_selecao_visao_logistica"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "aux_selecao_visao_logisticas_have_aux_selecao_visao_logisticas"
+			        },
+			        {
+			          "Name": {
+			            "Subject": {
+			              "Role": "aux_selecao_visao_logistica"
+			            },
+			            "Name": {
+			              "Role": "aux_selecao_visao_logistica.aux_selecao_visao_logistica"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "aux_selecao_visao_logisticas_are_names_IDs_of_aux_selecao_visao_logisticas"
+			        }
+			      ]
+			    },
+			    "fato_review_has_medida_menor_avaliacoes_estado": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_reviews"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_review": {
+			          "Target": {
+			            "Entity": "fato_review"
+			          }
+			        },
+			        "medida.menor_avaliacoes_estado": {
+			          "Target": {
+			            "Entity": "medida.menor_avaliacoes_estado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_review"
+			            },
+			            "Object": {
+			              "Role": "medida.menor_avaliacoes_estado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_reviews_have___menor_avaliacoes_estado"
+			        }
+			      ]
+			    },
+			    "dim_customer_has_medida_menor_avaliacoes_estado": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_customers"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_customer": {
+			          "Target": {
+			            "Entity": "dim_customer"
+			          }
+			        },
+			        "medida.menor_avaliacoes_estado": {
+			          "Target": {
+			            "Entity": "medida.menor_avaliacoes_estado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_customer"
+			            },
+			            "Object": {
+			              "Role": "medida.menor_avaliacoes_estado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_customers_have___menor_avaliacoes_estado"
+			        }
+			      ]
+			    },
+			    "fato_review_has_medida_maior_avaliacoes_estado": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_reviews"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_review": {
+			          "Target": {
+			            "Entity": "fato_review"
+			          }
+			        },
+			        "medida.maior_avaliacoes_estado": {
+			          "Target": {
+			            "Entity": "medida.maior_avaliacoes_estado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_review"
+			            },
+			            "Object": {
+			              "Role": "medida.maior_avaliacoes_estado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_reviews_have___maior_avaliacoes_estado"
+			        }
+			      ]
+			    },
+			    "dim_customer_has_medida_maior_avaliacoes_estado": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_customers"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_customer": {
+			          "Target": {
+			            "Entity": "dim_customer"
+			          }
+			        },
+			        "medida.maior_avaliacoes_estado": {
+			          "Target": {
+			            "Entity": "medida.maior_avaliacoes_estado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_customer"
+			            },
+			            "Object": {
+			              "Role": "medida.maior_avaliacoes_estado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_customers_have___maior_avaliacoes_estado"
+			        }
+			      ]
+			    },
+			    "fato_order_has_medida_faturamento_formatado": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_order": {
+			          "Target": {
+			            "Entity": "fato_order"
+			          }
+			        },
+			        "medida.faturamento_formatado": {
+			          "Target": {
+			            "Entity": "medida.faturamento_formatado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_order"
+			            },
+			            "Object": {
+			              "Role": "medida.faturamento_formatado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_orders_have___faturamento_formatado"
+			        }
+			      ]
+			    },
+			    "dim_customer_has_medida_t__top_5_estados_pedidos_atrasados": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_customers"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_customer": {
+			          "Target": {
+			            "Entity": "dim_customer"
+			          }
+			        },
+			        "medida.t__top_5_estados_pedidos_atrasados": {
+			          "Target": {
+			            "Entity": "medida.t__top_5_estados_pedidos_atrasados"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_customer"
+			            },
+			            "Object": {
+			              "Role": "medida.t__top_5_estados_pedidos_atrasados"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_customers_have_t__top_5_estados_pedidos_atrasados"
+			        }
+			      ]
+			    },
+			    "aux_pareto_has_valor_auxPareto": {
+			      "Binding": {
+			        "ConceptualEntity": "auxPareto"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "aux_pareto": {
+			          "Target": {
+			            "Entity": "aux_pareto"
+			          }
+			        },
+			        "aux_pareto.valor_auxPareto": {
+			          "Target": {
+			            "Entity": "aux_pareto.valor_auxPareto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "aux_pareto"
+			            },
+			            "Object": {
+			              "Role": "aux_pareto.valor_auxPareto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "aux_pareto_have_valor_auxPareto"
+			        }
+			      ]
+			    },
+			    "aux_pareto_has_aux_pareto": {
+			      "Binding": {
+			        "ConceptualEntity": "auxPareto"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "aux_pareto": {
+			          "Target": {
+			            "Entity": "aux_pareto"
+			          }
+			        },
+			        "aux_pareto.aux_pareto": {
+			          "Target": {
+			            "Entity": "aux_pareto.aux_pareto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "aux_pareto"
+			            },
+			            "Object": {
+			              "Role": "aux_pareto.aux_pareto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "aux_pareto_have_aux_pareto"
+			        }
+			      ]
+			    },
+			    "fato_order_has_medida_qtd_pedidos_entregues": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_order": {
+			          "Target": {
+			            "Entity": "fato_order"
+			          }
+			        },
+			        "medida.qtd_pedidos_entregues": {
+			          "Target": {
+			            "Entity": "medida.qtd_pedidos_entregues"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_order"
+			            },
+			            "Object": {
+			              "Role": "medida.qtd_pedidos_entregues"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_orders_have___qtd_pedidos_entregues"
+			        }
+			      ]
+			    },
+			    "aux_pareto_has_medida_aux_selecao_pareto": {
+			      "Binding": {
+			        "ConceptualEntity": "auxPareto"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "aux_pareto": {
+			          "Target": {
+			            "Entity": "aux_pareto"
+			          }
+			        },
+			        "medida.aux_selecao_pareto": {
+			          "Target": {
+			            "Entity": "medida.aux_selecao_pareto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "aux_pareto"
+			            },
+			            "Object": {
+			              "Role": "medida.aux_selecao_pareto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "aux_pareto_have___aux_selecao_pareto"
+			        }
+			      ]
+			    },
+			    "dim_product_has_medida_aux_qtd_produtos_pareto": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_products"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_product": {
+			          "Target": {
+			            "Entity": "dim_product"
+			          }
+			        },
+			        "medida.aux_qtd_produtos_pareto": {
+			          "Target": {
+			            "Entity": "medida.aux_qtd_produtos_pareto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_product"
+			            },
+			            "Object": {
+			              "Role": "medida.aux_qtd_produtos_pareto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_products_have___aux_qtd_produtos_pareto"
+			        }
+			      ]
+			    },
+			    "dim_product_has_medida_qtd_produtos_pareto1": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_products"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_product": {
+			          "Target": {
+			            "Entity": "dim_product"
+			          }
+			        },
+			        "medida.qtd_produtos_pareto1": {
+			          "Target": {
+			            "Entity": "medida.qtd_produtos_pareto1"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_product"
+			            },
+			            "Object": {
+			              "Role": "medida.qtd_produtos_pareto1"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_products_have___qtd_produtos_pareto"
+			        }
+			      ]
+			    },
+			    "dim_product_has_medida_qtd_produtos_pareto": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_products"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_product": {
+			          "Target": {
+			            "Entity": "dim_product"
+			          }
+			        },
+			        "medida.qtd_produtos_pareto": {
+			          "Target": {
+			            "Entity": "medida.qtd_produtos_pareto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_product"
+			            },
+			            "Object": {
+			              "Role": "medida.qtd_produtos_pareto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_products_have___qtd_produtos_pareto1"
+			        }
+			      ]
+			    },
+			    "fato_order_has_medida_faturamento_selecao_pareto": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_order": {
+			          "Target": {
+			            "Entity": "fato_order"
+			          }
+			        },
+			        "medida.faturamento_selecao_pareto": {
+			          "Target": {
+			            "Entity": "medida.faturamento_selecao_pareto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_order"
+			            },
+			            "Object": {
+			              "Role": "medida.faturamento_selecao_pareto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_orders_have___faturamento_selecao_pareto"
+			        }
+			      ]
+			    },
+			    "fato_order_has_medida_pareto": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_order": {
+			          "Target": {
+			            "Entity": "fato_order"
+			          }
+			        },
+			        "medida.pareto": {
+			          "Target": {
+			            "Entity": "medida.pareto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_order"
+			            },
+			            "Object": {
+			              "Role": "medida.pareto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_orders_have___pareto"
+			        }
+			      ]
+			    },
+			    "fato_order_has_medida_faturamento_acumulado": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_orders"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_order": {
+			          "Target": {
+			            "Entity": "fato_order"
+			          }
+			        },
+			        "medida.faturamento_acumulado": {
+			          "Target": {
+			            "Entity": "medida.faturamento_acumulado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_order"
+			            },
+			            "Object": {
+			              "Role": "medida.faturamento_acumulado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_orders_have___faturamento_acumulado"
+			        }
+			      ]
+			    },
+			    "fato_review_has_medida_avaliacoes_neutras": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_reviews"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_review": {
+			          "Target": {
+			            "Entity": "fato_review"
+			          }
+			        },
+			        "medida.avaliacoes_neutras": {
+			          "Target": {
+			            "Entity": "medida.avaliacoes_neutras"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_review"
+			            },
+			            "Object": {
+			              "Role": "medida.avaliacoes_neutras"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_reviews_have__avaliacoes_neutras"
+			        }
+			      ]
+			    },
+			    "fato_review_has_medida_avaliacoes_negativas": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_reviews"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_review": {
+			          "Target": {
+			            "Entity": "fato_review"
+			          }
+			        },
+			        "medida.avaliacoes_negativas": {
+			          "Target": {
+			            "Entity": "medida.avaliacoes_negativas"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_review"
+			            },
+			            "Object": {
+			              "Role": "medida.avaliacoes_negativas"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_reviews_have__avaliacoes_negativas"
+			        }
+			      ]
+			    },
+			    "fato_review_has_medida_avaliacoes_positivas": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_reviews"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_review": {
+			          "Target": {
+			            "Entity": "fato_review"
+			          }
+			        },
+			        "medida.avaliacoes_positivas": {
+			          "Target": {
+			            "Entity": "medida.avaliacoes_positivas"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_review"
+			            },
+			            "Object": {
+			              "Role": "medida.avaliacoes_positivas"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_reviews_have__avaliacoes_positivas"
+			        }
+			      ]
+			    },
+			    "fato_review_has_medida_nota_media_avaliacoes": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_reviews"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_review": {
+			          "Target": {
+			            "Entity": "fato_review"
+			          }
+			        },
+			        "medida.nota_media_avaliacoes": {
+			          "Target": {
+			            "Entity": "medida.nota_media_avaliacoes"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_review"
+			            },
+			            "Object": {
+			              "Role": "medida.nota_media_avaliacoes"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_reviews_have_nota_media_avaliacoes"
+			        }
+			      ]
+			    },
+			    "fato_review_has_medida_qtd_avaliacoes": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_reviews"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_review": {
+			          "Target": {
+			            "Entity": "fato_review"
+			          }
+			        },
+			        "medida.qtd_avaliacoes": {
+			          "Target": {
+			            "Entity": "medida.qtd_avaliacoes"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_review"
+			            },
+			            "Object": {
+			              "Role": "medida.qtd_avaliacoes"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_reviews_have___qtd_avaliacoes"
+			        }
+			      ]
+			    },
+			    "fato_review_has_score_estrela": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_reviews"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_review": {
+			          "Target": {
+			            "Entity": "fato_review"
+			          }
+			        },
+			        "fato_review.score_estrela": {
+			          "Target": {
+			            "Entity": "fato_review.score_estrela"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_review"
+			            },
+			            "Object": {
+			              "Role": "fato_review.score_estrela"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_reviews_have_score_estrela"
+			        }
+			      ]
+			    },
+			    "dim_customer_has_cidade": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_customers"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_customer": {
+			          "Target": {
+			            "Entity": "dim_customer"
+			          }
+			        },
+			        "dim_customer.cidade": {
+			          "Target": {
+			            "Entity": "dim_customer.cidade"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_customer"
+			            },
+			            "Object": {
+			              "Role": "dim_customer.cidade"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_customers_have_cidades"
 			        }
 			      ]
 			    },
@@ -7793,39 +10490,6 @@ cultureInfo pt-BR
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "fato_orders_have___qtd_clientes_ano"
-			        }
-			      ]
-			    },
-			    "dim_customer_has_cidade": {
-			      "Binding": {
-			        "ConceptualEntity": "dim_customers"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "dim_customer": {
-			          "Target": {
-			            "Entity": "dim_customer"
-			          }
-			        },
-			        "dim_customer.cidade": {
-			          "Target": {
-			            "Entity": "dim_customer.cidade"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_customer"
-			            },
-			            "Object": {
-			              "Role": "dim_customer.cidade"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dim_customers_have_cidades"
 			        }
 			      ]
 			    },
@@ -10958,52 +13622,6 @@ cultureInfo pt-BR
 			        }
 			      ]
 			    },
-			    "dim_sellers_has_id": {
-			      "Binding": {
-			        "ConceptualEntity": "dim_sellers"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "dim_sellers": {
-			          "Target": {
-			            "Entity": "dim_sellers"
-			          }
-			        },
-			        "dim_sellers.id": {
-			          "Target": {
-			            "Entity": "dim_sellers.id"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_sellers"
-			            },
-			            "Object": {
-			              "Role": "dim_sellers.id"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dim_sellers_have_ids"
-			        },
-			        {
-			          "Name": {
-			            "Subject": {
-			              "Role": "dim_sellers"
-			            },
-			            "Name": {
-			              "Role": "dim_sellers.id"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "ids_are_names_IDs_of_dim_sellers"
-			        }
-			      ]
-			    },
 			    "dim_product_has_categoria": {
 			      "Binding": {
 			        "ConceptualEntity": "dim_products"
@@ -11067,52 +13685,6 @@ cultureInfo pt-BR
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "dim_products_have_id_produtos"
-			        }
-			      ]
-			    },
-			    "dim_product_has_id": {
-			      "Binding": {
-			        "ConceptualEntity": "dim_products"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "dim_product": {
-			          "Target": {
-			            "Entity": "dim_product"
-			          }
-			        },
-			        "dim_product.id": {
-			          "Target": {
-			            "Entity": "dim_product.id"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_product"
-			            },
-			            "Object": {
-			              "Role": "dim_product.id"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dim_products_have_ids"
-			        },
-			        {
-			          "Name": {
-			            "Subject": {
-			              "Role": "dim_product"
-			            },
-			            "Name": {
-			              "Role": "dim_product.id"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "ids_are_names_IDs_of_dim_products"
 			        }
 			      ]
 			    },
@@ -11344,52 +13916,6 @@ cultureInfo pt-BR
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "dim_customers_have_id_customers"
-			        }
-			      ]
-			    },
-			    "dim_customer_has_id": {
-			      "Binding": {
-			        "ConceptualEntity": "dim_customers"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "dim_customer": {
-			          "Target": {
-			            "Entity": "dim_customer"
-			          }
-			        },
-			        "dim_customer.id": {
-			          "Target": {
-			            "Entity": "dim_customer.id"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_customer"
-			            },
-			            "Object": {
-			              "Role": "dim_customer.id"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dim_customers_have_ids"
-			        },
-			        {
-			          "Name": {
-			            "Subject": {
-			              "Role": "dim_customer"
-			            },
-			            "Name": {
-			              "Role": "dim_customer.id"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "ids_are_names_IDs_of_dim_customers"
 			        }
 			      ]
 			    },
@@ -11702,250 +14228,6 @@ cultureInfo pt-BR
 			        }
 			      ]
 			    },
-			    "dim_sellers_sell_fato_order": {
-			      "Binding": {
-			        "ConceptualEntity": "fato_orders"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "dim_sellers": {
-			          "Target": {
-			            "Entity": "dim_sellers"
-			          },
-			          "Nouns": [
-			            {
-			              "seller": {
-			                "State": "Generated"
-			              }
-			            }
-			          ]
-			        },
-			        "fato_order": {
-			          "Target": {
-			            "Entity": "fato_order"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Verb": {
-			            "Subject": {
-			              "Role": "dim_sellers"
-			            },
-			            "Verbs": [
-			              {
-			                "sell": {
-			                  "State": "Generated"
-			                }
-			              }
-			            ],
-			            "Object": {
-			              "Role": "fato_order"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.75,
-			          "ID": "dim_sellers_sell_fato_orders"
-			        },
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fato_order"
-			            },
-			            "Object": {
-			              "Role": "dim_sellers"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fato_orders_have_dim_sellers"
-			        },
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_sellers"
-			            },
-			            "Object": {
-			              "Role": "fato_order"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dim_sellers_have_fato_orders"
-			        }
-			      ]
-			    },
-			    "fato_order_has_dim_product": {
-			      "Binding": {
-			        "ConceptualEntity": "fato_orders"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fato_order": {
-			          "Target": {
-			            "Entity": "fato_order"
-			          }
-			        },
-			        "dim_product": {
-			          "Target": {
-			            "Entity": "dim_product"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fato_order"
-			            },
-			            "Object": {
-			              "Role": "dim_product"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fato_orders_have_dim_products"
-			        },
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_product"
-			            },
-			            "Object": {
-			              "Role": "fato_order"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dim_products_have_fato_orders"
-			        }
-			      ]
-			    },
-			    "fato_order_has_dim_hora": {
-			      "Binding": {
-			        "ConceptualEntity": "fato_orders"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fato_order": {
-			          "Target": {
-			            "Entity": "fato_order"
-			          }
-			        },
-			        "dim_hora": {
-			          "Target": {
-			            "Entity": "dim_hora"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fato_order"
-			            },
-			            "Object": {
-			              "Role": "dim_hora"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fato_orders_have_dim_horas"
-			        },
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_hora"
-			            },
-			            "Object": {
-			              "Role": "fato_order"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dim_horas_have_fato_orders"
-			        }
-			      ]
-			    },
-			    "fato_order_has_dim_customer": {
-			      "Binding": {
-			        "ConceptualEntity": "fato_orders"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fato_order": {
-			          "Target": {
-			            "Entity": "fato_order"
-			          }
-			        },
-			        "dim_customer": {
-			          "Target": {
-			            "Entity": "dim_customer"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fato_order"
-			            },
-			            "Object": {
-			              "Role": "dim_customer"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fato_orders_have_dim_customers"
-			        }
-			      ]
-			    },
-			    "fato_review_has_dim_calendario": {
-			      "Binding": {
-			        "ConceptualEntity": "fato_reviews"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fato_review": {
-			          "Target": {
-			            "Entity": "fato_review"
-			          }
-			        },
-			        "dim_calendario": {
-			          "Target": {
-			            "Entity": "dim_calendario"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fato_review"
-			            },
-			            "Object": {
-			              "Role": "dim_calendario"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fato_reviews_have_dim_calendarios"
-			        },
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_calendario"
-			            },
-			            "Object": {
-			              "Role": "fato_review"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dim_calendarios_have_fato_reviews"
-			        }
-			      ]
-			    },
 			    "fato_review_has_dim_hora": {
 			      "Binding": {
 			        "ConceptualEntity": "fato_reviews"
@@ -11989,6 +14271,138 @@ cultureInfo pt-BR
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "dim_horas_have_fato_reviews"
+			        }
+			      ]
+			    },
+			    "fato_review_has_dim_sellers": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_reviews"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_review": {
+			          "Target": {
+			            "Entity": "fato_review"
+			          }
+			        },
+			        "dim_sellers": {
+			          "Target": {
+			            "Entity": "dim_sellers"
+			          },
+			          "Nouns": [
+			            {
+			              "seller": {
+			                "State": "Generated"
+			              }
+			            }
+			          ]
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_review"
+			            },
+			            "Object": {
+			              "Role": "dim_sellers"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_reviews_have_dim_sellers"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_sellers"
+			            },
+			            "Object": {
+			              "Role": "fato_review"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_sellers_have_fato_reviews"
+			        }
+			      ]
+			    },
+			    "fato_review_has_dim_customer": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_reviews"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_review": {
+			          "Target": {
+			            "Entity": "fato_review"
+			          }
+			        },
+			        "dim_customer": {
+			          "Target": {
+			            "Entity": "dim_customer"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_review"
+			            },
+			            "Object": {
+			              "Role": "dim_customer"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_reviews_have_dim_customers"
+			        }
+			      ]
+			    },
+			    "fato_review_has_dim_product": {
+			      "Binding": {
+			        "ConceptualEntity": "fato_reviews"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fato_review": {
+			          "Target": {
+			            "Entity": "fato_review"
+			          }
+			        },
+			        "dim_product": {
+			          "Target": {
+			            "Entity": "dim_product"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fato_review"
+			            },
+			            "Object": {
+			              "Role": "dim_product"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fato_reviews_have_dim_products"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_product"
+			            },
+			            "Object": {
+			              "Role": "fato_review"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_products_have_fato_reviews"
 			        }
 			      ]
 			    }

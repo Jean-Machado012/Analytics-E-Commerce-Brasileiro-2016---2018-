@@ -1,11 +1,11 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "57ce7af8803135db1a31",
   "position": {
-    "x": 1119.0243642657438,
-    "y": 360.73811742777264,
+    "x": 1111.6623618692586,
+    "y": 342.33311143655976,
     "z": 5000,
-    "height": 699.3902276660898,
+    "height": 715.95473305818143,
     "width": 776.6912528291839,
     "tabOrder": 5000
   },
@@ -116,14 +116,14 @@
                           "min": {
                             "color": {
                               "Literal": {
-                                "Value": "'#FFFFFF'"
+                                "Value": "'#FEFEFD'"
                               }
                             }
                           },
                           "max": {
                             "color": {
                               "Literal": {
-                                "Value": "'#70bbff'"
+                                "Value": "'#021547'"
                               }
                             }
                           },
@@ -161,14 +161,14 @@
                           "min": {
                             "color": {
                               "Literal": {
-                                "Value": "'#FFFFFF'"
+                                "Value": "'#FEFEFD'"
                               }
                             }
                           },
                           "max": {
                             "color": {
                               "Literal": {
-                                "Value": "'#70bbff'"
+                                "Value": "'#021547'"
                               }
                             }
                           },
@@ -481,6 +481,45 @@
               "expr": {
                 "Literal": {
                   "Value": "'d1389acb9aec4e7729ec'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }

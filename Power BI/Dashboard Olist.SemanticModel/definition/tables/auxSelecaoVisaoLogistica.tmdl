@@ -1,0 +1,49 @@
+table auxSelecaoVisaoLogistica
+	lineageTag: 2fc2f473-73b5-4ea6-b5f9-8cf2ab62b2a8
+
+	column auxSelecaoVisaoLogistica
+		lineageTag: 5a19f95f-458c-4c75-b14a-47c562fa6604
+		summarizeBy: none
+		sourceColumn: [Value1]
+		sortByColumn: 'auxSelecaoVisaoLogistica Pedido'
+
+		relatedColumnDetails
+			groupByColumn: 'auxSelecaoVisaoLogistica Campos'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'auxSelecaoVisaoLogistica Campos'
+		isHidden
+		lineageTag: 16fc11d4-ed8d-4bb1-bdf4-b6b456de6ffb
+		summarizeBy: none
+		sourceColumn: [Value2]
+		sortByColumn: 'auxSelecaoVisaoLogistica Pedido'
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 3,
+				  "kind": 2
+				}
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'auxSelecaoVisaoLogistica Pedido'
+		isHidden
+		formatString: 0
+		lineageTag: 8e37f4f4-599f-477b-8692-80703be7a225
+		summarizeBy: sum
+		sourceColumn: [Value3]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition auxSelecaoVisaoLogistica = calculated
+		mode: import
+		source =
+				{
+				    ("Entregues Prazo", NAMEOF('Medidas'[% | Pedidos Entregues Prazo]), 0),
+				    ("Atrasados", NAMEOF('Medidas'[% | Pedidos Atrasados]), 1),
+				    ("Não Entregues", NAMEOF('Medidas'[% | Pedidos Nao Entregues]), 2)
+				}
+
+	annotation PBI_Id = f077e7a843c54b1fadc65ccbdee454fa
+

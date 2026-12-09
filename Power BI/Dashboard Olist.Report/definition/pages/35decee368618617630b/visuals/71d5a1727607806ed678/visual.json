@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "71d5a1727607806ed678",
   "position": {
-    "x": 1323.3199307682066,
-    "y": 228.22207429103983,
-    "z": 5,
-    "height": 833.74677140194387,
-    "width": 559.51218213287189,
-    "tabOrder": 5
+    "x": 1371.1729463453603,
+    "y": 163.80455332179471,
+    "z": 5000,
+    "height": 890,
+    "width": 520.86166955132478,
+    "tabOrder": 5000
   },
   "visual": {
     "visualType": "map",
@@ -42,11 +42,28 @@
                       "Entity": "Medidas"
                     }
                   },
-                  "Property": "$ | Faturamento"
+                  "Property": "# | Qtd Itens"
                 }
               },
-              "queryRef": "Medidas.$ | Faturamento",
-              "nativeQueryRef": "$ | Faturamento"
+              "queryRef": "Medidas.# | Qtd Itens",
+              "nativeQueryRef": "Qtd Itens",
+              "displayName": "Qtd Itens"
+            }
+          ],
+          "fieldParameters": [
+            {
+              "parameterExpr": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "auxSelecaoGeralBarras"
+                    }
+                  },
+                  "Property": "auxSelecaoGeralBarras"
+                }
+              },
+              "index": 0,
+              "length": 1
             }
           ]
         }
@@ -135,6 +152,58 @@
         }
       ],
       "categoryLabels": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dataPoint": [
+        {
+          "properties": {
+            "fill": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#495B8A'"
+                    }
+                  }
+                }
+              }
+            },
+            "showAllDataPoints": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
         {
           "properties": {
             "show": {

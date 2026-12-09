@@ -4,5 +4,99 @@
   "displayName": "Logistica",
   "displayOption": "FitToPage",
   "height": 1080,
-  "width": 1920
+  "width": 1920,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "image": {
+            "image": {
+              "name": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'Logistica.svg'"
+                  }
+                }
+              },
+              "url": {
+                "expr": {
+                  "ResourcePackageItem": {
+                    "PackageName": "RegisteredResources",
+                    "PackageType": 1,
+                    "ItemName": "Logistica034182155943701886.svg"
+                  }
+                }
+              },
+              "scaling": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'Fit'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "9d15efb027b76022212e",
+      "target": "2cc320da16c431527632",
+      "type": "DataFilter"
+    },
+    {
+      "source": "9d15efb027b76022212e",
+      "target": "0522e5c6c1ba9633e5be",
+      "type": "DataFilter"
+    },
+    {
+      "source": "9d15efb027b76022212e",
+      "target": "9358b4479c3407d3273d",
+      "type": "DataFilter"
+    },
+    {
+      "source": "2cc320da16c431527632",
+      "target": "9d15efb027b76022212e",
+      "type": "DataFilter"
+    },
+    {
+      "source": "2cc320da16c431527632",
+      "target": "0522e5c6c1ba9633e5be",
+      "type": "DataFilter"
+    },
+    {
+      "source": "2cc320da16c431527632",
+      "target": "9358b4479c3407d3273d",
+      "type": "DataFilter"
+    },
+    {
+      "source": "a8695561607c830c4bd6",
+      "target": "9d15efb027b76022212e",
+      "type": "DataFilter"
+    },
+    {
+      "source": "a8695561607c830c4bd6",
+      "target": "9358b4479c3407d3273d",
+      "type": "DataFilter"
+    },
+    {
+      "source": "a8695561607c830c4bd6",
+      "target": "2cc320da16c431527632",
+      "type": "DataFilter"
+    },
+    {
+      "source": "a8695561607c830c4bd6",
+      "target": "0522e5c6c1ba9633e5be",
+      "type": "DataFilter"
+    }
+  ]
 }

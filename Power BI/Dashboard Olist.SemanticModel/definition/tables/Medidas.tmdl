@@ -518,6 +518,7 @@ table Medidas
 			RETURN
 			COUNTROWS(vClienteNovos)
 		formatString: #,0
+		displayFolder: Gerais
 		lineageTag: 4674ac41-6fa4-47f4-9e0d-80f2e6b53ba2
 
 	measure '$ | Ticket Medio Cliente' =
@@ -550,6 +551,7 @@ table Medidas
 			    vClientesNovos
 			)
 		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: Gerais
 		lineageTag: 55519d96-6d69-4ae5-a9d9-166e0ffe3c07
 
 		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
@@ -722,7 +724,7 @@ table Medidas
 			    [# | Qtd Ordens],
 			    fato_orders[data_recebido_customer] > fato_orders[data_prevista_entrega_customer]
 			)
-		formatString: 0
+		formatString: #,0
 		displayFolder: Logistica
 		lineageTag: 232606fc-f32f-4c76-9a44-a99e49b7fea1
 
@@ -732,9 +734,304 @@ table Medidas
 			    [# | Qtd Ordens],
 			    ISBLANK(fato_orders[data_recebido_customer])
 			)
-		formatString: 0
+		formatString: #,0
 		displayFolder: Logistica
 		lineageTag: 48024187-5ae5-49c3-902e-b362a86e9a78
+
+	measure '# | Qtd Avaliacoes' = DISTINCTCOUNT(fato_reviews[idReview])
+		formatString: #,0
+		displayFolder: Reviews
+		lineageTag: 74c20293-94d9-47ed-a596-20081c6fc2cd
+
+	measure 'Nota Media Avaliacoes' = AVERAGE(fato_reviews[score])
+		displayFolder: Reviews
+		lineageTag: a2d521b4-fcfd-429e-840e-9b2b157b80aa
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '% Avaliacoes Positivas' =
+			
+			VAR vTotAval = [# | Qtd Avaliacoes]
+			VAR vAvavPositivas =
+			CALCULATE(
+			    [# | Qtd Avaliacoes],
+			    fato_reviews[score] > 3
+			)
+			VAR vPercent =
+			DIVIDE(
+			    vAvavPositivas,
+			    vTotAval
+			)
+			RETURN
+			vPercent
+		formatString: 0.00%;-0.00%;0.00%
+		displayFolder: Reviews
+		lineageTag: d3cc824a-5fd6-4bf2-aee9-87f393af039c
+
+	measure '% Avaliacoes Negativas' =
+			
+			VAR vTotAval = [# | Qtd Avaliacoes]
+			VAR vAvavNegativas =
+			CALCULATE(
+			    [# | Qtd Avaliacoes],
+			    fato_reviews[score] < 3
+			)
+			VAR vPercent =
+			DIVIDE(
+			    vAvavNegativas,
+			    vTotAval
+			)
+			RETURN
+			vPercent
+		formatString: 0.00%;-0.00%;0.00%
+		displayFolder: Reviews
+		lineageTag: e83dc323-eb62-42db-91be-7047a899d24b
+
+	measure '% Avaliacoes Neutras' =
+			
+			VAR vTotAval = [# | Qtd Avaliacoes]
+			VAR vAvavNeutras =
+			CALCULATE(
+			    [# | Qtd Avaliacoes],
+			    fato_reviews[score] = 3
+			)
+			VAR vPercent =
+			DIVIDE(
+			    vAvavNeutras,
+			    vTotAval
+			)
+			RETURN
+			vPercent
+		formatString: 0.00%;-0.00%;0.00%
+		displayFolder: Reviews
+		lineageTag: 64f9038b-1119-4925-aae0-0482d3c2c664
+
+	measure '$ | Faturamento Acumulado' =
+			
+			VAR vFatContexto = [$ | Faturamento]
+			VAR vFatAcumulado =
+			CALCULATE(
+			    [$ | Faturamento],
+			    FILTER(
+			        ALLSELECTED(dim_products[categoria]),
+			        [$ | Faturamento] >= vFatContexto
+			    )
+			)
+			RETURN
+			vFatAcumulado
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: Pareto
+		lineageTag: 6c285c85-b2b1-4434-a4ad-0fc67fff98b8
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	measure '% | Pareto' =
+			
+			VAR vFatTotal =
+			CALCULATE(
+			    [$ | Faturamento],
+			    ALLSELECTED(dim_products[categoria])
+			)
+			VAR vPercent =
+			DIVIDE(
+			    [$ | Faturamento Acumulado],
+			    vFatTotal
+			)
+			RETURN
+			vPercent
+		formatString: 0.00%;-0.00%;0.00%
+		displayFolder: Pareto
+		lineageTag: 8ff75fcc-d007-4a70-9bea-b080bfd07baa
+
+	measure '$ | Faturamento Selecao Pareto' =
+			
+			CALCULATE(
+			    [$ | Faturamento],
+			    FILTER(
+			        ALLSELECTED(dim_products[categoria]),
+			        [% | Pareto] <= auxPareto[Valor auxPareto]
+			    )
+			)
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: Pareto
+		lineageTag: 18b3487a-798a-4d95-9220-64529c8616dc
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	measure '# | Qtd Produtos Pareto' =
+			
+			CALCULATE(
+			    COUNTROWS(
+			        FILTER(
+			            ALLSELECTED(dim_products[categoria]),
+			            [% | Pareto] <= auxPareto[Valor auxPareto]
+			        )
+			    )
+			)
+		formatString: 0
+		displayFolder: Pareto
+		lineageTag: 6bb3aa14-d1e5-41c5-a169-a7bee346bb4d
+
+	measure '% | Qtd Produtos Pareto' =
+			
+			DIVIDE(
+			    [# | Qtd Produtos Pareto],
+			    DISTINCTCOUNT(dim_products[categoria])
+			)
+		formatString: 0.00%;-0.00%;0.00%
+		displayFolder: Pareto
+		lineageTag: e82c78c8-32f4-4df3-804f-bf8beb613278
+
+	measure '% | Aux Qtd Produtos Pareto' = 1 -[% | Qtd Produtos Pareto]
+		formatString: 0.00%;-0.00%;0.00%
+		displayFolder: Pareto
+		lineageTag: 7edd5060-09a5-4817-9352-ff7e6e937a8a
+
+	measure '% | Aux Selecao Pareto' = 1 - [Valor auxPareto]
+		displayFolder: Pareto
+		lineageTag: 4ccf7a78-8d5b-4be1-ab20-e11faa555e4f
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '# | Qtd Pedidos Entregues' =
+			
+			CALCULATE(
+			    [# | Qtd Ordens],
+			    NOT ISBLANK(fato_orders[data_recebido_customer])
+			)
+		formatString: #,0
+		displayFolder: Logistica
+		lineageTag: aea11385-7e1e-497e-ab0e-37c64772c14e
+
+	measure 'T | Top 5 Estados Pedidos Atrasados' =
+			
+			VAR vEstados =
+			CALCULATE(
+			    CONCATENATEX(
+			        TOPN(
+			                5,
+			            FILTER(
+			                VALUES(dim_customers[uf]),
+			                [% | Pedidos Atrasados]
+			            )
+			        ),
+			            dim_customers[uf],
+			            ", "
+			    )
+			)
+			RETURN
+			CONCATENATE(
+			    "TOP 5 Estados com maior porcentagem de pedidos atrasados são: ",
+			    vEstados
+			)
+		displayFolder: UX\Texto
+		lineageTag: 61cd2443-0c69-4011-b2b9-87b5a7b6c305
+
+	measure '$ | Faturamento Formatado' =
+			
+			VAR vFaturamento = [$ | Faturamento]
+			VAR vFatFormatado =
+			SWITCH(
+			    TRUE(),
+			    vFaturamento > 1000000000, FORMAT(vFaturamento, "#0,,, Bi"),
+			    vFaturamento > 1000000, FORMAT(vFaturamento, "#0,, Mi"),
+			    vFaturamento > 1000, FORMAT(vFaturamento, "#0, K"),
+			    FORMAT(vFaturamento, "#0")
+			)
+			RETURN
+			vFatFormatado
+		displayFolder: UX
+		lineageTag: b6cd7abe-fb6e-4454-b73f-8fd12cdd345e
+
+	measure '# | Maior Avaliacoes Estado' =
+			
+			CALCULATE(
+			    CONCATENATEX(
+			        TOPN(
+			                1,
+			            FILTER(
+			                VALUES(dim_customers[uf]),
+			                [# | Qtd Avaliacoes]
+			            ), [# | Qtd Avaliacoes],
+			            DESC
+			        ),
+			            dim_customers[uf],
+			            ", "
+			    )
+			)
+		displayFolder: Reviews
+		lineageTag: 6cdac8ce-cc73-4a08-8e2f-d25b4f156c30
+
+	measure '# | Menor Avaliacoes Estado' =
+			
+			CALCULATE(
+			    CONCATENATEX(
+			        TOPN(
+			                1,
+			            FILTER(
+			                VALUES(dim_customers[uf]),
+			                [# | Qtd Avaliacoes]
+			            ),
+			            [# | Qtd Avaliacoes],
+			            ASC
+			        ),
+			            dim_customers[uf],
+			            ", "
+			    )
+			)
+		displayFolder: Reviews
+		lineageTag: 8809b2cd-9905-43e2-a4ab-46e02d8eadff
+
+	measure 'Cor | Faturamento' =
+			
+			VAR vMesAtual = MAX(dim_calendario[MesNum])
+			VAR vFatAtual = [$ | Faturamento]
+			VAR vFatAnterior = [$ LM | Faturamento]
+			RETURN
+			SWITCH(
+			    TRUE(),
+			    vMesAtual = 1, "Black",
+			    vFatAtual > vFatAnterior, "#779E44",
+			    "#E64E36"
+			)
+		displayFolder: UX\Cores
+		lineageTag: 34cd3405-895b-4a83-b2cd-0639e67e24f6
+
+	measure 'Cor | Faturamento Detalhe' =
+			
+			IF(
+			    [% | Variacao Faturamento Mensal] > 0,
+			    "#779E44",
+			    "#E64E36"
+			)
+		displayFolder: UX\Cores
+		lineageTag: 3c09f827-01c0-42bb-8396-aee07c2c81d2
+
+	measure '% | Variacao Faturamento Mensal Detalhe' =
+			
+			IF(
+			    MAX(dim_calendario[MesNum]) = 1,
+			    BLANK(),
+			    FORMAT([% | Variacao Faturamento Mensal], "0.00% ↑; 0.00% ↓")
+			)
+		displayFolder: UX
+		lineageTag: 8a9536b7-5c6a-4484-aa80-bb9978db68a4
+
+	measure 'Seller mais votado' =
+			
+			CALCULATE(
+			        TOPN(
+			                1,
+			            FILTER(
+			                VALUES(fato_reviews[idSeller]),
+			                [# | Qtd Avaliacoes]
+			            ),
+			            [# | Qtd Avaliacoes],
+			            DESC
+			        )
+			)
+		displayFolder: Reviews
+		lineageTag: 750157c5-be77-4d6e-bdbc-9b4612bfaad1
 
 	column 'Coluna 1'
 		dataType: string
@@ -757,4 +1054,6 @@ table Medidas
 				    #"Tipo Alterado"
 
 	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navegação
 

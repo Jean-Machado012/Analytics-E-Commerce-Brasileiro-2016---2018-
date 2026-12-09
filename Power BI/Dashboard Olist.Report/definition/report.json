@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.3.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.4.0/schema.json",
   "themeCollection": {
     "baseTheme": {
       "name": "Fluent2-CY26SU10",
@@ -39,6 +39,12 @@
       }
     ]
   },
+  "publicCustomVisuals": [
+    "WordCloud1447959067750",
+    "ChicletSlicer1448559807354",
+    "WaffleChart1453776852267",
+    "enlightenWaffleChartC94C0BDE416B413A8071A92B5E75A718"
+  ],
   "resourcePackages": [
     {
       "name": "SharedResources",
@@ -50,6 +56,82 @@
           "type": "BaseTheme"
         }
       ]
+    },
+    {
+      "name": "RegisteredResources",
+      "type": "RegisteredResources",
+      "items": [
+        {
+          "name": "Capa5276334545099692.svg",
+          "path": "Capa5276334545099692.svg",
+          "type": "Image"
+        },
+        {
+          "name": "Customers3658624952470527.svg",
+          "path": "Customers3658624952470527.svg",
+          "type": "Image"
+        },
+        {
+          "name": "Geral49519203122464583.svg",
+          "path": "Geral49519203122464583.svg",
+          "type": "Image"
+        },
+        {
+          "name": "Icon_Customers49354080582670334.png",
+          "path": "Icon_Customers49354080582670334.png",
+          "type": "Image"
+        },
+        {
+          "name": "Icon_Customers7048903722330547.png",
+          "path": "Icon_Customers7048903722330547.png",
+          "type": "Image"
+        },
+        {
+          "name": "Icon_geral9423492769424575.png",
+          "path": "Icon_geral9423492769424575.png",
+          "type": "Image"
+        },
+        {
+          "name": "Icon_Logistic8263782465608273.png",
+          "path": "Icon_Logistic8263782465608273.png",
+          "type": "Image"
+        },
+        {
+          "name": "Icon_Products7143642570124813.png",
+          "path": "Icon_Products7143642570124813.png",
+          "type": "Image"
+        },
+        {
+          "name": "Icon_Review418416168851513.png",
+          "path": "Icon_Review418416168851513.png",
+          "type": "Image"
+        },
+        {
+          "name": "Logistica034182155943701886.svg",
+          "path": "Logistica034182155943701886.svg",
+          "type": "Image"
+        },
+        {
+          "name": "logo_olist_white_formatada18530912508475728.png",
+          "path": "logo_olist_white_formatada18530912508475728.png",
+          "type": "Image"
+        },
+        {
+          "name": "logo_olist5113889050597472.png",
+          "path": "logo_olist5113889050597472.png",
+          "type": "Image"
+        },
+        {
+          "name": "Produtos8071503419214123.svg",
+          "path": "Produtos8071503419214123.svg",
+          "type": "Image"
+        },
+        {
+          "name": "Reviews5109397453651323.svg",
+          "path": "Reviews5109397453651323.svg",
+          "type": "Image"
+        }
+      ]
     }
   ],
   "settings": {
@@ -58,6 +140,10 @@
     "defaultDrillFilterOtherVisuals": true,
     "allowChangeFilterTypes": true,
     "useEnhancedTooltips": true,
-    "useDefaultAggregateDisplayName": true
-  }
+    "useDefaultAggregateDisplayName": true,
+    "queryLimitOption": "None",
+    "customMemoryLimit": "1048576",
+    "customTimeoutLimit": "225"
+  },
+  "linguisticSchemaSyncVersion": 2
 }
